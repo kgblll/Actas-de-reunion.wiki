@@ -1,5 +1,25 @@
 # Español
 http://www.agenciasinc.es/Noticias/Una-nueva-herramienta-ayuda-a-ensenar-programacion-a-ninos-desde-los-seis-anos
+http://www.agenciasinc.es/Reportajes/Programadores-desde-la-mas-tierna-infancia
+http://medialab-prado.es/article/drscratch
+http://www.chaval.es/chavales/educacion/taller-gratuito-para-docentes-sobre-dr-scratch
+http://www.montevideo.com.uy/auc.aspx?270012
+http://pequelia.es/ninos/plataforma-dr-scratch-para-ensenar-programacion-a-los-ninos.html
+http://www.diarioextra.com/Noticia/detalle/258940/dr-scratch,-ninos-programadores
+http://www.efeescuela.es/noticias/la-plataforma-dr-scratch-recibe-un-premio-google-rise-award/
+http://educalab.es/-/investigadores-y-docentes-espanoles-reciben-el-google-rise-award-por-dr-scratch-
+http://www.ibercampus.es/google-premia-a-la-urjc-por-su-programa-dr-scratch-29607.htm
+http://www.scoop.it/t/tecnologia-y-robotica-educativa
+https://www.apicv.es/node/231
+http://www.entornointeligente.com/articulo/5852611/Dr-Scratch-ninos-programadores-06052015
 # Inglés
 # Alemán
 http://www.inside-it.ch/articles/40217
+
+#Blogs
+http://blogs.publico.es/eureka/2015/05/10/dr-scratch-aprendiendo-a-programar-desde-los-tres-anos/
+http://creaconlaura.blogspot.com.es/2015/01/dr-scratch-herramienta-para-evaluar-tus.html
+http://ceipmiskatonic.blogspot.com.es/2015/04/taller-de-dr-scratch.html
+http://tipsfemeninos.com/dr-scratch-ninos-programadores/
+http://parapnte.educacion.navarra.es/2014/09/09/dr-scratch-analisis-automatico-de-proyectos-scratch/
+
