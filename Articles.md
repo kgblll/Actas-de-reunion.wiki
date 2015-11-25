@@ -13,6 +13,8 @@ http://www.scoop.it/t/tecnologia-y-robotica-educativa
 https://www.apicv.es/node/231
 http://www.entornointeligente.com/articulo/5852611/Dr-Scratch-ninos-programadores-06052015
 # Inglés
+http://www.scientix.eu/web/guest/projects/project-detail?p_p_id=webcontentbrowser_WAR_scientixportlet_INSTANCE_nLk4&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_pos=1&p_p_col_count=2&_webcontentbrowser_WAR_scientixportlet_INSTANCE_nLk4_action=view-detail&_webcontentbrowser_WAR_scientixportlet_INSTANCE_nLk4_groupId=10137&_webcontentbrowser_WAR_scientixportlet_INSTANCE_nLk4_articleId=409502
+
 # Alemán
 http://www.inside-it.ch/articles/40217
 
@@ -22,4 +24,3 @@ http://creaconlaura.blogspot.com.es/2015/01/dr-scratch-herramienta-para-evaluar-
 http://ceipmiskatonic.blogspot.com.es/2015/04/taller-de-dr-scratch.html
 http://tipsfemeninos.com/dr-scratch-ninos-programadores/
 http://parapnte.educacion.navarra.es/2014/09/09/dr-scratch-analisis-automatico-de-proyectos-scratch/
-
